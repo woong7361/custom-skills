@@ -1,0 +1,11 @@
+.codex
+
+# Build and release artifacts
+codex-logging-onboarding/build/
+codex-logging-onboarding/dist/
+*.exe
+*.zip
+
+# Local runtime/debug artifacts
+*.log
+*.bak
